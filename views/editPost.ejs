@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tyler's Blog</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <h1>Edit Post</h1>
+
+    <form id="editPost" action="/update" method="POST">
+      <h3>Post Title:</h3>
+      <input name="postTitle" placeholder="<%= title %>" />
+      <h3>Post Body:</h3>
+      <textarea
+        name="postBody"
+        rows="4"
+        cols="50"
+        placeholder="<%= body %>"
+      ></textarea
+      ><br /><br />
+      <input class="submit" type="submit" value="Submit" />
+      <input type="hidden" name="postTitleOriginal" value="<%= title %>" />
+    </form>
+
+    <form id="cancelForm" action="/" method="GET">
+      <input class="cancel" type="submit" value="Cancel" />
+    </form>
+  </body>
+</html>

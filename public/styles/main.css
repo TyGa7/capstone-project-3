@@ -1,0 +1,124 @@
+body {
+  background: #f4f0e4;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    avenir next,
+    avenir,
+    segoe ui,
+    helvetica neue,
+    helvetica,
+    Ubuntu,
+    roboto,
+    noto,
+    arial,
+    sans-serif;
+  color: #44a194;
+}
+
+h1 {
+  text-align: center;
+}
+
+ul {
+  list-style-position: inside;
+  padding-right: 30px;
+}
+
+.center-container {
+  text-align: center;
+}
+
+.left-aligned-content {
+  display: inline-block;
+  text-align: left;
+  padding: 0 1em;
+}
+
+.submit {
+  background-color: #537d96;
+  color: #f4f0e4;
+  border: none;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.cancel {
+  background-color: #ec8f8d;
+  color: #f4f0e4;
+  border: none;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.delete {
+  background-color: #ec8f8d;
+  color: #f4f0e4;
+  border: none;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.return {
+  background-color: gray;
+  color: #f4f0e4;
+  border: none;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+}
+
+.list {
+  text-align: center;
+}
+
+#mainForm {
+  text-align: center;
+}
+
+#postForm {
+  text-align: center;
+}
+
+#cancelForm {
+  text-align: center;
+}
+
+#editPost {
+  text-align: center;
+}
+
+#deletePost {
+  text-align: center;
+}
+
+#returnHome {
+  text-align: center;
+}

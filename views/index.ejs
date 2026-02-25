@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tyler's Blog</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <h1>Welcome to Tyler's Blog</h1>
+
+  <form id="mainForm" action="/new" method="GET">
+    <input class="submit" type="submit" value="Create New Post" />
+  </form>
+  <div class="list">
+    <% if (locals.posts.length !== 0) { %>
+    <ul>
+      <% for (var i = 0; i < posts.length; i++) { %>
+        <li><a href="/posts/<%= posts[i].slug %>"><%= posts[i].title %></a></li>
+      <% } %>
+    </ul>
+    <% } else { %>
+      <h3>There doesn't seem to be anything here. Try creating a new post!</h3>
+    <% } %></div>
+</body>
+</html>

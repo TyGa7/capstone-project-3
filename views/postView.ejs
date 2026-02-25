@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tyler's Blog</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    <br /><br />
+    <div class="center-container">
+      <div class="left-aligned-content"><p><%= body %></p></div>
+    </div>
+    <br /><br />
+    <div class="form-container">
+      <form id="editPost" action="/edit" method="POST">
+        <input type="hidden" name="postTitle" value="<%= title %>" />
+        <input type="hidden" name="postBody" value="<%= body %>" />
+        <input class="submit" type="submit" value="Edit Post" />
+      </form>
+      <form id="deletePost" action="/delete" method="POST">
+        <input type="hidden" name="postTitle" value="<%= title %>" />
+        <input class="delete" type="submit" value="Delete Post" />
+      </form>
+    </div>
+    <br /><br />
+    <form id="returnHome" action="/" method="GET">
+      <input class="return" type="submit" value="Return" />
+    </form>
+  </body>
+</html>
